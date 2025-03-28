@@ -1,13 +1,13 @@
 # Project Documentation Home
 
-Welcome to the project’s documentation. Here you will find links to the key sections, including Use Cases and Risk Assessments for both the **Inventory Management System** and the **Veteran Health Management System**.
+Welcome to the project’s documentation. Here you will find links to the key sections, including Use Case templates and Risk Assessments for both the **Inventory Management System** and the **Veteran Health Management System**.
 
 ---
 
 ## 1. Inventory Management System
 
-### 1.1 Main Use Cases
-- **[Inventory Management System – Main Use Cases](Use-Case-Templates---Inventory-Management-System)**
+### 1.1 Use Case Templates
+- **[Inventory Management System](Use-Case-Templates---Inventory-Management-System)**
   - This document details the core functionalities for Administrators and Inventory Managers, including Login, Set Budget, Manage Inventory, and more.
 
 ### 1.2 Risk Assessment
