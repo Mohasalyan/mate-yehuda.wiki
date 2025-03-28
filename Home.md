@@ -18,8 +18,8 @@ Welcome to the project’s documentation. Here you will find links to the key se
 
 ## 2. Veteran Health Management System
 
-### 2.1 Main Use Cases
-- **[Veteran Health Management System – Main Use Cases](Use-Case-Templates---Veteran-Health-Management-System)**
+### 2.1 Use Case Templates
+- **[Veteran Health Management System – Use Case Templates](Use-Case-Templates---Veteran-Health-Management-System)**
   - This document covers the core functionalities for Nurses and other stakeholders, including Login, Daily Tests Management, Manage Follow-Up List, and more.
 
 ### 2.2 Risk Assessment
@@ -32,11 +32,10 @@ Welcome to the project’s documentation. Here you will find links to the key se
 
 1. **Navigate** to any of the above sections to read or download the relevant documentation.  
 2. **Stay Informed** by reviewing the risk assessments to understand potential vulnerabilities and planned mitigations.  
-3. **Contribute** any updates or corrections by editing the respective Markdown files or opening a new pull request.
 
 For any questions, please reach out to the project team or open an issue in the repository.
 
 ---
 
-**Last Updated**: March 27, 2025  
+**Last Updated**: March 28, 2025  
 **Maintainer**: Project Team
