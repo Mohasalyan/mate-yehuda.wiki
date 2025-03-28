@@ -1,7 +1,3 @@
-Below is a consolidated version of the main use cases for your Inventory Management System, formatted so you can simply copy and paste into a GitHub Wiki.
-
----
-
 # Inventory Management System – Main Use Cases
 
 ## 1. Login
