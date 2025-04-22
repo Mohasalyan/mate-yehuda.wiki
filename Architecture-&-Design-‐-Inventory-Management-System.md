@@ -1,9 +1,9 @@
-# 🧱 System Architecture - Inventory Management Web Application
+# Architecture
 
-This document describes the **three-tier architecture** of the Inventory Management Web Application, which is built using **Firebase** as the backend solution. The system is divided into the following layers:
----
+### This section describes the **three-tier architecture** of the Inventory Management Web Application, which is built using **Firebase** as the backend solution. The system is divided into the following layers:
+
 ![Architecutre](https://github.com/user-attachments/assets/17993162-46a1-45dc-b766-b0eb8ced2ffc)
----
+
 ## 🎨 Presentation Layer
 
 The **Presentation Layer** represents the user interface where all interactions begin. It includes UI components that are accessed by two main user roles:
@@ -61,3 +61,7 @@ The **Data Layer** is where all persistent data is stored and retrieved. The sys
   - Historical spending data
 
 All communication between this layer and the Business Logic Layer is managed through secure API calls and Firebase SDK integrations.
+
+---
+# Design
+### The database is implemented using Firebase, a NoSQL document-based database service.
