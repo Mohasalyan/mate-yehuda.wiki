@@ -1,6 +1,6 @@
 # Architecture
 
-### This section describes the **three-tier architecture** of the Inventory Management Web Application, which is built using **Firebase** as the backend solution. The system is divided into the following layers:
+This section describes the **three-tier architecture** of the Inventory Management Web Application, which is built using **Firebase** as the backend solution. The system is divided into the following layers:
 
 ![Architecutre](https://github.com/user-attachments/assets/17993162-46a1-45dc-b766-b0eb8ced2ffc)
 
@@ -64,4 +64,4 @@ All communication between this layer and the Business Logic Layer is managed thr
 
 ---
 # Design
-### The database is implemented using Firebase, a NoSQL document-based database service.
+The database is implemented using Firebase, a NoSQL document-based database service.
