@@ -1,9 +1,9 @@
 # 🧱 System Architecture - Inventory Management Web Application
 
 This document describes the **three-tier architecture** of the Inventory Management Web Application, which is built using **Firebase** as the backend solution. The system is divided into the following layers:
-
 ---
-
+![Architecutre](https://github.com/user-attachments/assets/17993162-46a1-45dc-b766-b0eb8ced2ffc)
+---
 ## 🎨 Presentation Layer
 
 The **Presentation Layer** represents the user interface where all interactions begin. It includes UI components that are accessed by two main user roles:
