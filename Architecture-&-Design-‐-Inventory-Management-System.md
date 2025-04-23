@@ -65,3 +65,39 @@ All communication between this layer and the Business Logic Layer is managed thr
 ---
 # Design
 The database is implemented using Firebase, a NoSQL document-based database service.
+
+![Design](https://github.com/user-attachments/assets/6c148ccd-8a86-46f8-aa4b-db699928014a)
+---
+
+- ### User:
+   The base class for system users with authentication information (id, email, password) and basic user operations like login and logout. Users have assigned roles determining their system permissions.
+
+- ### Role:
+   An enumeration class defining user permission levels: ADMIN and INVENTORY_MANAGER. This controls access to different system functions.
+
+- ### Admin:
+   This class represents system administrators who have elevated privileges. Admins can set budgets and view spending reports, likely for financial oversight of the inventory management system.
+
+- ### InventoryManager:
+   A specialized user role responsible for inventory operations, including managing shopping lists, registering purchases, tracking product usage, and reviewing budget spending.
+
+- ### Budget:
+   Tracks financial limitations for purchasing, containing budget amount and modification date. This class is set by Admins and affects Purchases.
+
+- ### Product:
+   Represents individual items in inventory with details like name, category, quantity, and price. Includes functionality to check if the product quantity is running low.
+
+- ### Inventory:
+   The central repository of product information with methods to add, remove, update, and query products. This is the main data store for the system.
+
+- ### ShoppingList:
+   A collection of products intended for purchase. Users can manage items in their shopping list, view contents, and clear the list when finished.
+
+- ### Purchase:
+   Represents a completed purchase transaction with identifiers, cost information, date, and receipt URL. Purchases are associated with shopping lists and trigger inventory updates.
+
+- ### Report:
+   The Report class contains information about system-generated reports, including metadata such as who generated it, when it was created, and the type of report. Reports appear to be used for tracking budget and inventory metrics.
+
+- ### ReportType:
+   An enumeration class defining different report categories: BUDGET, PURCHASE, and LOW_STOCK_ALERT. This provides standardized report classification.
