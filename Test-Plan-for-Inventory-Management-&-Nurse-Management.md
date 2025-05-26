@@ -4,5 +4,5 @@
 ![image](https://github.com/user-attachments/assets/d3c83926-839d-4bbb-a639-e53b42ddf1c9)
 
 ## Nurse Management System
-![image](https://github.com/user-attachments/assets/1a70d942-1c6d-4e3e-841f-d10a107eea27)
+![image](https://github.com/user-attachments/assets/db425b35-8a6d-4c50-be08-171203166da9)
 [Nurse_TestCases.docx](https://github.com/user-attachments/files/20440296/Nurse_TestCases.docx)
