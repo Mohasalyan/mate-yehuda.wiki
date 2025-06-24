@@ -1,0 +1,49 @@
+![](https://github.com/Mohasalyan/mate-yehuda/blob/main/wiki_images/mate_yehuda.jpg)
+
+# Risk Case: Team Split
+
+During the development process, the original team was divided into two separate teams due to scheduling conflicts and differing work focuses 
+The project was like two websites that are not related to each other. So we made this step and split.
+
+## Impact:
+
+•⁠  ⁠Coordination between team members became more complex.
+•⁠  ⁠Shared responsibilities such as data modeling and component design required additional alignment meetings.
+•⁠  ⁠Integration of separate codebases became more time-consuming and error-prone.
+
+## Resolution:
+
+•⁠  ⁠We established clear responsibilities for each sub-team.
+•⁠  ⁠Regular check-ins were held to align progress.
+•⁠  ⁠Git branching and pull request conventions were reinforced to maintain code consistency and ensure smooth merging.
+
+# Test Case 1: Follow-Up List Collection Error
+
+## Issue:
+A misnaming in the Firestore collection used for storing follow-up data caused a disconnect between the frontend and backend, leading to a failure in rendering the follow-up list.
+
+## Impact:
+
+•⁠  ⁠Nurses were unable to view or manage veterans requiring follow-up care.
+•⁠  ⁠The frontend was working correctly , while the backend was not storing the data under a wrongly named collection.
+
+## Solution:
+
+•⁠  ⁠We revised and standardized collection naming conventions across the codebase.
+•⁠  ⁠Added error logging in both frontend and backend to catch future collection mismatches.
+•⁠  ⁠Verified functionality end-to-end after correction.
+
+# Test Case 2: UI Issues and Fixes
+
+## Issue:
+We encountered several UI problems, including misaligned buttons, inconsistent text sizes, and non-responsive elements on smaller screens.
+
+## Impact:
+•⁠  ⁠The user experience was negatively affected
+•⁠  ⁠Navigation was unclear in some views, impacting workflow efficiency.
+
+## Solution:
+
+•⁠  ⁠Conducted a full UI review and applied consistent styling using responsive CSS techniques.
+•⁠  ⁠Used media queries and layout adjustments to ensure proper rendering across devices.
+•⁠  ⁠Validated the interface with test users (nurses) to confirm usability improvements.
