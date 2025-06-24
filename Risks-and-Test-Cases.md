@@ -3,7 +3,7 @@
 
 Mate Yehuda Nursing Home is a dedicated long-term care facility that provides medical, emotional, and daily living support for elderly residents, including veterans and individuals requiring specialized care. The center emphasizes personalized attention, continuous monitoring, and a respectful, homelike environment to ensure the well-being and dignity of each resident.
 
-The healthcare staff—particularly nurses—play a critical role in managing daily routines, medical tests, medication schedules, and follow-up care. Given the complexity of tasks and the need for accurate and real-time data handling, Mate Yehuda required a digital solution to streamline operations and reduce manual workload.
+The healthcare staff, particularly nurses, who play a critical role in managing daily routines, medical tests, medication schedules, and follow-up care. Given the complexity of tasks and the need for accurate and real-time data handling, Mate Yehuda required a digital solution to streamline operations and reduce manual workload.
 
 ## Risk Case: Team Split
 
@@ -18,9 +18,9 @@ The project was like two websites that are not related to each other. So we made
 
 ### Resolution:
 
-* ⁠  ⁠We established clear responsibilities for each sub-team.
+* ⁠  ⁠We split up into two teams, and established clear responsibilities for each sub-team.
 * ⁠  ⁠Regular check-ins were held to align progress.
-* ⁠  ⁠Git branching and pull request conventions were reinforced to maintain code consistency and ensure smooth merging.
+* ⁠  ⁠Git branching and pull request conventions were reinforced to maintain code consistency and ensure smooth merging, where the projects' repositories were also different.
 
 ## Test Case 1: Follow-Up List Collection Error
 
