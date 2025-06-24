@@ -5,7 +5,7 @@ Mate Yehuda Nursing Home is a dedicated long-term care facility that provides me
 
 The healthcare staff, particularly nurses, who play a critical role in managing daily routines, medical tests, medication schedules, and follow-up care. Given the complexity of tasks and the need for accurate and real-time data handling, Mate Yehuda required a digital solution to streamline operations and reduce manual workload.
 
-## Risk Case: Team Split
+## Risk Case: Team Split and Push Conflicts
 
 During the development process, the original team was divided into two separate teams due to scheduling conflicts and differing work focuses 
 The project was like two websites that are not related to each other. So we made this step and split.
