@@ -32,13 +32,7 @@ App Website: https://nurse-app-b247e.web.app/
 
 ***
 
-## 5. Important Emails
-* **Admin Login:** Email: admin@nurse-my.com | Password: admin123
-* **Third-party Access:** Email: mateyehuda20@gmail.com | Password: Mm123@monako
-
-***
-
-## 6. User Instructions
+## 5. User Instructions
 ### Admin – Managing Users
 **User Registration and Approval:**
 * New users must verify their email and wait for admin approval.
@@ -217,7 +211,7 @@ Available Features:
 
 ***
 
-## 7. FAQ – Common Issues & Solutions
+## 6. FAQ – Common Issues & Solutions
 **Q: New user can’t log in**
 1. Make sure the email is verified.
 1. Confirm that the admin approved the account.
@@ -240,19 +234,14 @@ Available Features:
 
 ***
 
-## 8. Important Notes
+## 7. Important Notes
 * All changes must be explicitly saved using the “Save” button.
 * Unsaved changes will be lost if the page is closed or the connection drops.
 * Abnormal test results automatically mark patients for follow-up.
 
-## 9. Support Contact
-**Contact Name:** Mohammad Alyan
-
-**Phone:** 054-610-3029
-
 ***
 
-## 10. Disclaimer
+## 8. Disclaimer
 ⚠️ This system was developed as part of a student project.
 The developers, academic staff, and institution hold no responsibility for use, data loss, or medical consequences.
 
